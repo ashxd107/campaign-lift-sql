@@ -1,0 +1,4 @@
+data/
+*.duckdb*
+__pycache__/
+INTERVIEW_PREP.md
